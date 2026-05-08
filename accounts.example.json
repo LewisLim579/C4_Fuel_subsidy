@@ -1,0 +1,23 @@
+{
+  "_comment": "이 파일을 accounts.json 으로 복사한 뒤 본인 계정 정보로 채우세요. accounts.json 은 .gitignore 에 포함되어 커밋되지 않습니다.",
+  "_format": "각 사이트별로 객체 배열. name 은 별칭(파일명에 사용), id/pw 는 사이트 로그인 자격증명.",
+  "taxi": [
+    {
+      "name": "A지점택시",
+      "id": "your_taxi_id",
+      "pw": "your_taxi_password"
+    },
+    {
+      "name": "B지점택시",
+      "id": "second_taxi_id",
+      "pw": "second_taxi_password"
+    }
+  ],
+  "truck": [
+    {
+      "name": "A지점화물",
+      "id": "your_truck_id",
+      "pw": "your_truck_password"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.env
+accounts.json
+__pycache__/
+*.pyc
+downloads/
+output/
+.venv/
+venv/
+*.log
+state_*.json
